@@ -1,1 +1,1 @@
-# HenBabyH-square-one
+This notebook was run locally on pycharm, so the 3 csv files (test.csv, train.csv and sample_submission.csv) need to be in the same folder as the notebook if run locally, or the the code block 2 needs to be modified to be fit with the correct location of the datasets if run on a browser
